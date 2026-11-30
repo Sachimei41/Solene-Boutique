@@ -1,6 +1,6 @@
-// SOLÈNE BOUTIQUE - CLIENT-SIDE SCRIPTING (Modules 5 & 6)
+// SOLÈNE BOUTIQUE - CLIENT-SIDE SCRIPTING
 
-// 1. LOCAL STORAGE CART HELPERS (Module 6)
+// 1. LOCAL STORAGE CART HELPERS
 function loadCart() {
     const saved = localStorage.getItem("soleneCart");
     return JSON.parse(saved || "[]");
@@ -45,7 +45,7 @@ function updateCartUI() {
     cartTotal.textContent = "₱" + total.toLocaleString();
 }
 
-// 2. PRODUCT CATALOG FILTER & SEARCH (Module 5)
+// 2. PRODUCT CATALOG FILTER & SEARCH
 const filterButtons = document.querySelectorAll(".filter-btn");
 const searchInput = document.querySelector("#search-input");
 const productCards = document.querySelectorAll("#catalog-list .product-card");
@@ -160,7 +160,7 @@ if (checkoutBtn) {
     });
 }
 
-// 4. CONTACT US FORM VALIDATION (Module 5)
+// 4. CONTACT US FORM VALIDATION
 const contactForm = document.querySelector("#contact-form");
 if (contactForm) {
     contactForm.addEventListener("submit", function (event) {
