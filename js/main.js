@@ -45,7 +45,7 @@ function updateCartUI() {
     cartTotal.textContent = "₱" + total.toLocaleString();
 }
 
-// 2. PRODUCT CATALOG FILTER & SEARCH (Module 5)
+// 2. PRODUCT CATALOG FILTER & SEARCH
 const filterButtons = document.querySelectorAll(".filter-btn");
 const searchInput = document.querySelector("#search-input");
 const productCards = document.querySelectorAll("#catalog-list .product-card");
