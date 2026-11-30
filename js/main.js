@@ -206,7 +206,7 @@ if (contactForm) {
         }
 
         if (isValid) {
-            resultBox.textContent = "Thank you, " + nameInput.value.trim() + "! Your message regarding "" + topicInput.value + "" has been received (Simulated Confirmation).";
+            resultBox.textContent = "Thank you, " + nameInput.value.trim() + "! Your message regarding \"" + topicInput.value + "\" has been received (Simulated Confirmation).";
             resultBox.classList.remove("hidden");
             contactForm.reset();
         }
